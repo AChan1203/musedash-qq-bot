@@ -1,0 +1,26 @@
+# 白名单：只发布源码、文档和配置模板。
+# 真实配置（config.json，含 AppSecret）、数据库、密钥、日志、缓存、备份一律不入库。
+/*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/requirements.txt
+!/config.example.json
+!/run.py
+!/supervisor.py
+!/start-bot.ps1
+!/mdbot/
+!/docs/
+
+__pycache__/
+*.py[cod]
+*.bak
+*.bak-*
+*.tmp
+*.pid
+*.log
+*.db
+*.db-*
+*.sqlite*
+config.json
+secret.key
